@@ -1,0 +1,139 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  sidebar
+  ----------------
+*/
+
+.sidebar-contact {
+  margin-bottom: 32px;
+  padding: 16px 24px;
+  background-color: #0F1D39;
+  color: #fff;
+  display: flex;
+  flex-flow: column;
+  justify-content: center;
+  text-align: center;
+
+  &__desc {
+    margin-bottom: 16px;
+  }
+}
+
+.sidebar-bn {
+  margin-bottom: 32px;
+  width: 100%;
+
+  &__img {
+    width: 100%;
+  }
+}
+
+.sidebar-category {
+  margin-bottom: 32px;
+  &__ttl {
+    margin-bottom: 24px;
+    padding: 16px 0;
+    text-align: center;
+    font-weight: bold;
+    color: #fff;
+    background-color: vars.$secondary-color;
+  }
+
+  &__item {
+    padding: 0 24px;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    color: #A5A5A5;
+
+    &::before {
+      content: '';
+      display: block;
+      height: 2px;
+      width: 8px;
+      background-color: #F8BE02;
+      margin-right: 8px;
+    }
+
+    a:hover {
+      opacity: 1;
+      color: #000;
+      text-decoration: underline;
+    }
+  }
+}
+
+.sidebar-reccomend {
+  &__ttl {
+    margin-bottom: 24px;
+    padding: 16px 0;
+    text-align: center;
+    font-weight: bold;
+    color: #fff;
+    background-color: vars.$secondary-color;
+  }
+
+  &__box {
+    display: flex;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #ddd;
+    &:hover {
+      opacity: 1;
+      .sidebar-reccomend__box-text h3 {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  &__box-img {
+    margin-right: 15px;
+    max-width: 80px;
+  }
+
+  &__box-text h3 {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+}
+
+.sidebar-search {
+  overflow: hidden;
+  margin-bottom: 40px;
+  padding-bottom: 0;
+
+  @media #{vars.$sp} {
+    padding: 0 24px;
+  }
+
+  &__body {
+    display: flex;
+    position: relative;
+  }
+
+  &__textarea {
+    line-height: 23px;
+    padding: 10px 13px;
+    font-size: 14px;
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    background-color: #F7F8F8;
+    color: #808080;
+    border: 1px solid #CCC !important;
+  }
+
+  &__button {
+    padding: 10px 13px;
+    background-color: vars.$secondary-color;
+  }
+
+  &__img {
+    width: 20px;
+    height: 18px;
+  }
+}

@@ -1,0 +1,66 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "お知らせ" %}
+{% set description = "" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "s" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom relative path #}
+{% set path = "." %}
+
+{# Custom tags before </body> #}
+{% block customJs %}
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main>
+    {% include 'component/fix-bnr.njk' %}
+    {% include 'component/fix-bnr--contact.njk' %}
+
+    <div class="news-list">
+        <h1 class="news-list__ttl">お知らせ</h1>
+        <div class="news-list__body">
+            <div class="news-list__list">
+                <li class="news-list__item">
+                    <a class="news-list__box">
+                        <div class="news-list__box-date">2021.3.8</div>
+                        <h3 class="news-list__box-ttl">お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。</h3>
+                    </a>
+                </li>
+                <li class="news-list__item">
+                    <a class="news-list__box">
+                        <div class="news-list__box-date">2021.3.8</div>
+                        <h3 class="news-list__box-ttl">お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。</h3>
+                    </a>
+                </li>
+                <li class="news-list__item">
+                    <a class="news-list__box">
+                        <div class="news-list__box-date">2021.3.8</div>
+                        <h3 class="news-list__box-ttl">お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。</h3>
+                    </a>
+                </li>
+                <li class="news-list__item">
+                    <a class="news-list__box">
+                        <div class="news-list__box-date">2021.3.8</div>
+                        <h3 class="news-list__box-ttl">お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。</h3>
+                    </a>
+                </li>
+            </div>
+
+            {% include 'component/pagination.njk' %}
+        </div>
+    </div>
+
+    {% include 'component/breadcrumbs.njk' %}
+</main>
+
+{% endblock %}

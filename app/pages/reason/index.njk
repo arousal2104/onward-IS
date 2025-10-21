@@ -1,0 +1,95 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "セールスプロモーション" %}
+{% set description = "お客様の潜在ニーズを発掘し、マーケティング課題の解決をご支援いたします。" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom relative path #}
+{% set path = "." %}
+
+{# Custom tags before </body> #}
+{% block customJs %}
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main>
+    {% include 'component/fix-bnr.njk' %}
+    {% include 'component/fix-bnr--contact.njk' %}
+
+    <seciton id="hero" class="in-hero">
+        <div class="in-hero__in in-hero__in--reason">
+            <h1 class="in-hero__ttl">REASON</h1>
+            <div class="in-hero__ruby">選ばれる理由</div>
+            <div class="in-hero__desc">高い提案・企画力と、製造まで一貫して社内で行う細やかな体制で多くの企業様に選ばれています。</div>
+        </div>
+    </seciton>
+
+    <section class="reason-list">
+        <div class="reason-list__in">
+            <div class="reason-list__line">
+                <div class="reason-list__cont">
+                    <div class="reason-list__ttl-wrap">
+                        <div class="reason-list__num">01</div>
+                        <h2 class="reason-list__ttl">顧客の課題に寄り添ったコンサルティング</h2>
+                    </div>
+                    <div class="reason-list__desc">お客様の課題に寄り添ったコンサルティングで潜在的なニーズを発掘し、課題解決のためのソリューションを企画・提案します。</div>
+                </div>
+
+                <div class="reason-list__img-wrap">
+                    <img class="reason-list__img" src="../assets/img/reason/img_01.png" alt="">
+                </div>
+            </div>
+
+            <div class="flex reason-list__line reason-list__line--reverse">
+                <div class="reason-list__cont">
+                    <div class="reason-list__ttl-wrap">
+                        <div class="reason-list__num">02</div>
+                        <h2 class="reason-list__ttl">
+                            オンワードグループならではの<br class="pc-only">
+                            デザイン力を活かした商品企画
+                        </h2>
+                    </div>
+                    <div class="reason-list__desc">社内にデザイナーが在籍している総合アパレル企業だからこそ、高いデザイン力を活かした商品企画がご提案可能です。</div>
+                </div>
+
+                <div class="reason-list__img-wrap">
+                    <img class="reason-list__img" src="../assets/img/reason/img_02.png" alt="">
+                </div>
+            </div>
+
+            <div class="flex reason-list__line">
+                <div class="reason-list__cont">
+                    <div class="reason-list__ttl-wrap">
+                        <div class="reason-list__num">03</div>
+                        <h2 class="reason-list__ttl">企画～製造まで一気通貫で支援</h2>
+                    </div>
+                    <div class="reason-list__desc">企画、素材の開発、デザイン、納品まですべて一気通貫体制で行うため、それぞれが密に連携しお客さまの本当に求めていることをスムーズに、確実に実現します。</div>
+                </div>
+
+                <div class="reason-list__img-wrap">
+                    <img class="reason-list__img" src="../assets/img/reason/img_03.png" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    {% include 'partial/company.njk' %}
+
+    {% include 'partial/works-cases.njk' %}
+
+    {% include 'component/breadcrumbs.njk' %}
+
+    {% include 'partial/to-contact.njk' %}
+</main>
+
+{% endblock %}

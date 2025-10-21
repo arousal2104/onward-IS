@@ -1,0 +1,122 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "実績・事例紹介" %}
+{% set description = "高いデザイン性と費用対効果で多くのお客様に選ばれています。" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "s" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom relative path #}
+{% set path = "." %}
+
+{# Custom tags before </body> #}
+{% block customJs %}
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main>
+    {% include 'component/fix-bnr.njk' %}
+    {% include 'component/fix-bnr--contact.njk' %}
+
+    <seciton id="hero" class="in-hero in-hero--works">
+        <div class="in-hero__in in-hero__in--works-cases">
+            <h1 class="in-hero__ttl">WORKS/CASES</h1>
+            <div class="in-hero__ruby">実績・事例紹介</div>
+            <div class="in-hero__desc">高いデザイン性と費用対効果で多くのお客様に選ばれています。</div>
+        </div>
+    </seciton>
+
+    <section class="works-cases-search">
+        <div class="works-cases-search__in">
+            <h2 class="works-cases-search__ttl">サービスから探す</h2>
+
+            <div class="flex works-cases-search__category-list">
+                <a class="works-cases-search__category" href="">セールスプロモーション</a>
+                <a class="works-cases-search__category" href="">コーポレートブランディング</a>
+                <a class="works-cases-search__category" href="">インナーブランディング</a>
+                <a class="works-cases-search__category" href="">OEM・ODM</a>
+            </div>
+
+            <div class="works-cases-search__box-list">
+                <a class="works-cases-search__box">
+                    <img class="works-cases-search__box-img" src="../assets/img/common/works_01.png" alt="">
+                    <div class="works-cases-search__box-category">セールスプロモーション</div>
+                    <h3 class="works-cases-search__box-ttl">上質な世界観を表現する「2023 HAPPY BAG」</h3>
+                    <div class="works-cases-search__box-name">タリーズコーヒージャパン株式会社様</div>
+                </a>
+
+                <a class="works-cases-search__box">
+                    <img class="works-cases-search__box-img" src="../assets/img/common/works_02.png" alt="">
+                    <div class="works-cases-search__box-category">セールスプロモーション</div>
+                    <h3 class="works-cases-search__box-ttl">リアリティを追求した球場模型 HAPPY BAG」</h3>
+                    <div class="works-cases-search__box-name">株式会社ファイターズ スポーツ&エンターテイメント様</div>
+                </a>
+
+                <a class="works-cases-search__box">
+                    <img class="works-cases-search__box-img" src="../assets/img/common/works_03.png" alt="">
+                    <div class="works-cases-search__box-category">セールスプロモーション</div>
+                    <h3 class="works-cases-search__box-ttl">BOSSブランドの30周年企画「五大陸」コラボレーション</h3>
+                    <div class="works-cases-search__box-name">サントリーフーズ株式会社様</div>
+                </a>
+
+                <a class="works-cases-search__box">
+                    <img class="works-cases-search__box-img" src="../assets/img/common/works_04.png" alt="">
+                    <div class="works-cases-search__box-category">セールスプロモーション</div>
+                    <h3 class="works-cases-search__box-ttl">上質な世界観を表現する「2023 HAPPY BAG」</h3>
+                    <div class="works-cases-search__box-name">タリーズコーヒージャパン株式会社様</div>
+                </a>
+
+                <a class="works-cases-search__box">
+                    <img class="works-cases-search__box-img" src="../assets/img/common/works_05.png" alt="">
+                    <div class="works-cases-search__box-category">セールスプロモーション</div>
+                    <h3 class="works-cases-search__box-ttl">リアリティを追求した球場模型 HAPPY BAG」</h3>
+                    <div class="works-cases-search__box-name">株式会社ファイターズ スポーツ&エンターテイメント様</div>
+                </a>
+
+                <a class="works-cases-search__box">
+                    <img class="works-cases-search__box-img" src="../assets/img/common/works_01.png" alt="">
+                    <div class="works-cases-search__box-category">セールスプロモーション</div>
+                    <h3 class="works-cases-search__box-ttl">BOSSブランドの30周年企画「五大陸」コラボレーション</h3>
+                    <div class="works-cases-search__box-name">サントリーフーズ株式会社様</div>
+                </a>
+
+                <a class="works-cases-search__box">
+                    <img class="works-cases-search__box-img" src="../assets/img/common/works_02.png" alt="">
+                    <div class="works-cases-search__box-category">セールスプロモーション</div>
+                    <h3 class="works-cases-search__box-ttl">上質な世界観を表現する「2023 HAPPY BAG」</h3>
+                    <div class="works-cases-search__box-name">タリーズコーヒージャパン株式会社様</div>
+                </a>
+
+                <a class="works-cases-search__box">
+                    <img class="works-cases-search__box-img" src="../assets/img/common/works_03.png" alt="">
+                    <div class="works-cases-search__box-category">セールスプロモーション</div>
+                    <h3 class="works-cases-search__box-ttl">リアリティを追求した球場模型 HAPPY BAG」</h3>
+                    <div class="works-cases-search__box-name">株式会社ファイターズ スポーツ&エンターテイメント様</div>
+                </a>
+
+                <a class="works-cases-search__box">
+                    <img class="works-cases-search__box-img" src="../assets/img/common/works_04.png" alt="">
+                    <div class="works-cases-search__box-category">セールスプロモーション</div>
+                    <h3 class="works-cases-search__box-ttl">BOSSブランドの30周年企画「五大陸」コラボレーション</h3>
+                    <div class="works-cases-search__box-name">サントリーフーズ株式会社様</div>
+                </a>
+            </div>
+
+            {% include 'component/pagination.njk' %}
+        </div>
+    </section>
+
+    {% include 'component/breadcrumbs.njk' %}
+
+    {% include 'partial/to-contact.njk' %}
+</main>
+
+{% endblock %}

@@ -1,0 +1,95 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "サービス資料" %}
+{% set description = "サービスの特長や事例などをまとめた資料がダウンロードできますので是非ご覧ください。" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "s" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom relative path #}
+{% set path = "." %}
+
+{# Custom tags before </body> #}
+{% block customJs %}
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main>
+    {% include 'component/fix-bnr.njk' %}
+    {% include 'component/fix-bnr--contact.njk' %}
+
+    <seciton id="hero" class="in-hero in-hero--document-service">
+        <div class="in-hero__in in-hero__in--document-service">
+            <h1 class="in-hero__ttl">DOCUMENT</h1>
+            <div class="in-hero__ruby">サービス資料</div>
+            <div class="in-hero__desc">サービスの特長や事例などをまとめた資料がダウンロードできますので是非ご覧ください。</div>
+        </div>
+    </seciton>
+
+    <section class="document-list">
+        <div class="document-list__in">
+
+            <div class="document-list__list">
+                <div class="document-list__box">
+                    <div class="document-list__box-img">
+                        <img src="../assets/img/column/column_img.png" alt="">
+                    </div>
+                    <div class="document-list__box-text">
+                        <div class="document-list__box-info">
+                            <div class="document-list__box-date">2021.3.8</div>
+                        </div>
+                        <h3 class="document-list__box-ttl">コラムタイトルが入ります。コラムタイトルが入ります。コラムタイトルが入ります。</h3>
+                        <p class="document-list__box-lead">リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード ...</p>
+                        <div class="btn btn--document document-list__btn">
+                            <a>サービス資料をダウンロード</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="document-list__box">
+                    <div class="document-list__box-img">
+                        <img src="../assets/img/column/column_img.png" alt="">
+                    </div>
+                    <div class="document-list__box-text">
+                        <div class="document-list__box-info">
+                            <div class="document-list__box-date">2021.3.8</div>
+                        </div>
+                        <h3 class="document-list__box-ttl">コラムタイトルが入ります。コラムタイトルが入ります。コラムタイトルが入ります。</h3>
+                        <p class="document-list__box-lead">リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード ...</p>
+                        <div class="btn btn--document document-list__btn">
+                            <a>サービス資料をダウンロード</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="document-list__box">
+                    <div class="document-list__box-img">
+                        <img src="../assets/img/column/column_img.png" alt="">
+                    </div>
+                    <div class="document-list__box-text">
+                        <div class="document-list__box-info">
+                            <div class="document-list__box-date">2021.3.8</div>
+                        </div>
+                        <h3 class="document-list__box-ttl">コラムタイトルが入ります。コラムタイトルが入ります。コラムタイトルが入ります。</h3>
+                        <p class="document-list__box-lead">リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード ...</p>
+                        <div class="btn btn--document document-list__btn">
+                            <a>サービス資料をダウンロード</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        {% include 'component/pagination.njk' %}
+    </section>
+
+    {% include 'component/breadcrumbs.njk' %}
+</main>
+
+{% endblock %}

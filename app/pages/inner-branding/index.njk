@@ -1,0 +1,371 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "インナーブランディング" %}
+{% set description = "社員のモチベーションやエンゲージメント向上をご支援いたします。" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom relative path #}
+{% set path = "." %}
+
+{# Custom tags before </body> #}
+{% block customJs %}
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main>
+    {% include 'component/fix-bnr.njk' %}
+    {% include 'component/fix-bnr--contact.njk' %}
+
+    <section id="hero" class="lp-hero">
+        <div class="lp-hero__in lp-hero__in--inner-branding">
+            <div class="lp-hero__tag-group">
+                <span class="lp-hero__tag">モチベーション向上</span>
+                <span class="lp-hero__tag">エンゲージメント向上</span>
+                <span class="lp-hero__tag">企業理念浸透</span>
+            </div>
+
+            <div class="lp-hero__desc">
+                社員のモチベーションやエンゲージメント向上をご支援いたします。
+            </div>
+            <h1 class="lp-hero__ttl">インナーブランディング</h1>
+
+            <div class="lp-hero__illust-wrap">
+                <img class="lp-hero__illust" src="../assets/img/inner-branding/main_02.png" alt="">
+            </div>
+        </div>
+    </section>
+
+    <section id="solution" class="lp-solution">
+        <div class="lp-solution__in">
+            <h2 class="ttl-secondary container lp-solution__ttl">
+                <div class="ttl-secondary__in lp-solution__ttl-in">
+                    <em>BUSINESS SOLUTION</em>
+                    <span>こんな課題を解決いたします。</span>
+                </div>
+            </h2>
+
+            <div class="flex lp-solution__box-wrap">
+                <div class="lp-solution__box">
+                    <h3 class="lp-solution__box-ttl">
+                        <div><span><b>社員モチベーション</b></span><br>を向上させたい</div>
+                    </h3>
+                    <img class="lp-solution__box-img" src="../assets/img/inner-branding/business_solution_01.png" alt="">
+                </div>
+
+                <div class="lp-solution__box">
+                    <h3 class="lp-solution__box-ttl">
+                        <div><span><b>インナーエンゲージメント</b></span><br>を向上させたい</div>
+                    </h3>
+                    <img class="lp-solution__box-img" src="../assets/img/inner-branding/business_solution_02.png" alt="">
+                </div>
+
+                <div class="lp-solution__box">
+                    <h3 class="lp-solution__box-ttl">
+                        <div>企業の<span><b>理念</b>や<b>カルチャー</b>を<br></span>浸透させたい</div>
+                    </h3>
+                    <img class="lp-solution__box-img" src="../assets/img/inner-branding/business_solution_03.png" alt="">
+                </div>
+            </div>
+        </div>
+
+        <div class="lp-solution-under lp-solution-under--inner-branding">
+            <div class="lp-solution-under__in">
+                <div class="lp-solution-under__ttl-wrap">
+                    <h3 class="lp-solution-under__ttl">
+                        オンワードコーポレートデザインが<br>
+                        社員のモチベーション・<br class="sp-only">エンゲージメント向上を<br>
+                        ご支援いたします。
+                    </h3>
+                </div>
+
+                <p class="lp-solution-under__desc">
+                    社員に企業ブランディングにコミットしてもらうためのコミュニケーションツールを通して、社員のモチベーション・エンゲージメント向上、 企業理念やコーポレートメッセージの浸透をサポートいたします。
+                <p>
+            </div>
+        </div>
+    </section>
+
+    <section id="our-client" class="lp-our-solution">
+        <h2 class="ttl-secondary container lp-our-solution__ttl">
+            <div class="ttl-secondary__in">
+                <em>OUR SOLUTION</em>
+                <span>ソリューション一覧</span>
+            </div>
+        </h2>
+
+        <div class="lp-our-solution__desc">
+            社員のモチベーションやエンゲージメント向上をご支援いたします。
+        </div>
+
+        <div class="flex lp-our-solution__list">
+            <div class="lp-our-solution__item">
+                <div class="flex lp-our-solution__item-box">
+                    <div class="lp-our-solution__item-name">
+                        エンゲージメント向上
+                    </div>
+                    <img class="lp-our-solution__item-img" src="../assets/img/inner-branding/our_solution_01.png" alt="">
+                </div>
+
+                <div class="lp-our-solution__item-desc">
+                    社員と会社のエンゲージメント向上や、 企業理念の浸透をサポートするギフトを企画・製造いたします。
+                </div>
+            </div>
+
+            <div class="lp-our-solution__item">
+                <div class="flex lp-our-solution__item-box">
+                    <div class="lp-our-solution__item-name">
+                        チーム力向上
+                    </div>
+                    <img class="lp-our-solution__item-img" src="../assets/img/inner-branding/our_solution_02.png" alt="">
+                </div>
+
+                <div class="lp-our-solution__item-desc">
+                    高いデザイン性やトレンドを反映させたスタッフウェアなどでチーム力を高め、プロジェクトの成功をサポートいたします。
+                </div>
+            </div>
+
+            <div class="lp-our-solution__item">
+                <div class="flex lp-our-solution__item-box">
+                    <div class="lp-our-solution__item-name">
+                        モチベーション向上
+                    </div>
+                    <img class="lp-our-solution__item-img" src="../assets/img/inner-branding/our_solution_03.png" alt="">
+                </div>
+
+                <div class="lp-our-solution__item-desc">
+                    社員のさらなるモチベーション向上につながるような、表彰・記念品を企画・製造いたします。
+                </div>
+            </div>
+        </div>
+    </section>
+
+    {% include 'partial/document.njk' %}
+
+    <section id="reasons" class="lp-reasons">
+        <div class="lp-reasons__in">
+            <h2 class="ttl-secondary container lp-reasons__ttl">
+                <div class="ttl-secondary__in lp-reasons__ttl-in">
+                    <em>REASON</em>
+                    <span>オンワードコーポレートデザインが選ばれる理由</span>
+                </div>
+            </h2>
+
+            <div class="lp-reasons__list">
+                <div class="lp-reasons__item">
+                    <h2 class="lp-reasons__item-ttl">①課題解決をお約束するコンサルティング力</h2>
+                    <div class="lp-reasons__item-desc">社員モチベーション・エンゲージメント向上、企業理念浸透など、インナーブランディングにおけるあらゆる課題を「モノやコト」を通じて解決してきたコンサルティング・課題解決力が強みです。</div>
+                </div>
+
+                <div class="lp-reasons__item">
+                    <h2 class="lp-reasons__item-ttl">②戦略立案・企画・実行まで全方位で支援可能</h2>
+                    <div class="lp-reasons__item-desc">戦略立案・企画・社員向け記念品製造まで、インナーブランディングに関わる多くの領域を自社で内製。全方位かつ高度な支援が可能です。</div>
+                </div>
+
+                <div class="lp-reasons__item">
+                    <h2 class="lp-reasons__item-ttl">③オンワードグループだからこその企画力・商品力</h2>
+                    <div class="lp-reasons__item-desc">アパレル会社であるオンワードグループだからこそできるブランドコラボレーションなどの企画や商品力はインナーブランディング成功における大きな強みになっています。</div>
+                </div>
+
+                <div class="lp-reasons__item">
+                    <h2 class="lp-reasons__item-ttl">④大手企業を中心とした強固な実績</h2>
+                    <div class="lp-reasons__item-desc">大手企業のインナーブランディングを支援してきた実績こそが信頼の証です。</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="case-study" class="lp-case-study">
+        <div class="lp-case-study__in">
+            <h2 class="lp-case-study__ttl">
+                <em>CASE STUDY</em>
+                <span>ケーススタディ</span>
+            </h2>
+
+            <div class="lp-case-study__desc">
+                オンワードコーポレートデザインのコンサルティングケーススタディを<br>
+                ご紹介いたします。
+            </div>
+
+            <div class="lp-case-study__box">
+                <div class="lp-case-study__box-ttl">
+                    CASE 1 　社内モチベーション向上
+                </div>
+
+                <div class="lp-case-study__box-cont">
+                    <div class="lp-case-study__line">
+                        <div class="lp-case-study__img-box">
+                            <img class="lp-case-study__img" src="../assets/img/inner-branding/casestudy_01.png" alt="''">
+                            <p class="lp-case-study__name">
+                                大手生命保険会社様
+                            </p>
+                        </div>
+
+                        <div class="lp-case-study__balloon">
+                            <div class="lp-case-study__balloon-ttl">
+                                抱えていた課題
+                            </div>
+
+                            <div class="lp-case-study__balloon-cont">
+                                <div class="lp-case-study__balloon-cont-txt">
+                                    営業職員に対するモチベーション向上施策として大規模な社内販売表彰大会を年に一度実施していた。表彰大会の在り方もマンネリ化しており、本来の目的である社員モチベーション向上に繋がる施策を検討。
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lp-case-study__arrow">
+                        <img class="lp-case-study__arrow-img" src="../assets/img/inner-branding/case-study-arrow.svg" alt="''">
+                    </div>
+
+                    <div class="lp-case-study__line lp-case-study__line--own">
+                        <div class="lp-case-study__img-box lp-case-study__img-box--own">
+                            <img class="lp-case-study__img lp-case-study__img--logo" src="../assets/img/inner-branding/casestudy_02.png" alt="''">
+                        </div>
+
+                        <div class="lp-case-study__balloon">
+                            <div class="lp-case-study__balloon-ttl lp-case-study__balloon-ttl--own">
+                                課題解決のために提案した内容
+                            </div>
+
+                            <div class="lp-case-study__balloon-cont lp-case-study__balloon-cont--own">
+                                <div class="lp-case-study__balloon-cont-txt">
+                                    知名度の高いファッション業界の有名デザイナーに表商品を依頼。<br>
+                                    表彰大会当日もデザイナーから社員へのメッセージ動画を上映。
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lp-case-study__arrow">
+                        <img class="lp-case-study__arrow-img" src="../assets/img/inner-branding/case-study-arrow.svg" alt="''">
+                    </div>
+
+                    <div class="lp-case-study__line">
+                        <div class="lp-case-study__balloon">
+                            <div class="lp-case-study__balloon-ttl lp-case-study__balloon-ttl--result">
+                                結果
+                            </div>
+
+                            <div class="lp-case-study__balloon-cont lp-case-study__balloon-cont--result">
+                                <div class="lp-case-study__balloon-cont-txt">
+                                    過去にない大きな盛り上がりを見せ、<br>
+                                    <span>社員モチベーションの向上と表彰大会自体の価値向上に繋がった。</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lp-case-study__box">
+                <div class="lp-case-study__box-ttl">
+                    CASE 2 : エンゲージメント向上
+                </div>
+
+                <div class="lp-case-study__box-cont">
+                    <div class="lp-case-study__line">
+                        <div class="lp-case-study__img-box">
+                            <img class="lp-case-study__img" src="../assets/img/inner-branding/casestudy_03.png" alt="''">
+                            <p class="lp-case-study__name">
+                                大手生命保険会社様
+                            </p>
+                        </div>
+
+                        <div class="lp-case-study__balloon">
+                            <div class="lp-case-study__balloon-ttl">
+                                抱えていた課題
+                            </div>
+
+                            <div class="lp-case-study__balloon-cont">
+                                <div class="lp-case-study__balloon-cont-txt">
+                                    全社を挙げて取り組むべく新商品発売が控えており、社員がどのようにして一丸となってセールス活動に取り組めるかを模索。
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lp-case-study__arrow">
+                        <img class="lp-case-study__arrow-img" src="../assets/img/inner-branding/case-study-arrow.svg" alt="''">
+                    </div>
+
+                    <div class="lp-case-study__line lp-case-study__line--own">
+                        <div class="lp-case-study__img-box lp-case-study__img-box--own">
+                            <img class="lp-case-study__img lp-case-study__img--logo" src="../assets/img/inner-branding/casestudy_02.png" alt="''">
+                        </div>
+
+                        <div class="lp-case-study__balloon">
+                            <div class="lp-case-study__balloon-ttl lp-case-study__balloon-ttl--own">
+                                課題解決のために提案した内容
+                            </div>
+
+                            <div class="lp-case-study__balloon-cont lp-case-study__balloon-cont--own">
+                                <div class="lp-case-study__balloon-cont-txt">
+                                    まずは新商品の内容やプロモーション計画を担当者に綿密にヒアリングを行った。<br>
+                                    キャンペーン用コスチュームの有効性をプレゼンし、商品＆企業ブランドカラー表現をベースにしつつデザイン性の高いウェアを提案し採用される。
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lp-case-study__arrow">
+                        <img class="lp-case-study__arrow-img" src="../assets/img/inner-branding/case-study-arrow.svg" alt="''">
+                    </div>
+
+                    <div class="lp-case-study__line">
+                        <div class="lp-case-study__balloon">
+                            <div class="lp-case-study__balloon-ttl lp-case-study__balloon-ttl--result">
+                                結果
+                            </div>
+
+                            <div class="lp-case-study__balloon-cont lp-case-study__balloon-cont--result">
+                                <div class="lp-case-study__balloon-cont-txt">
+                                    統一ウェアを全社員が着用することで販売キャンペーンが大成功を収める。<br>
+                                    <span>当初の販売目標から予算比大幅アップ</span>という実績報告を受ける。<br>
+                                    その後、本ウェアがスタッフの公式ユニフォームとして定着。
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    {% include 'partial/document.njk' %}
+
+    {% include 'partial/works-cases.njk' %}
+
+    {% include 'partial/company.njk' %}
+
+    <section class="lp-support">
+        <div class="lp-support__in">
+            <h2 class="lp-support__ttl">
+                <em>SUPPORT</em>
+                <span>ご支援の流れ</span>
+            </h2>
+
+            <div class="lp-support__desc">
+                納品まで社内一貫体制だからこそできる細やかなご対応で、不安のないお取り引きを目指しています。
+            </div>
+
+            <div class="lp-support__img-wrap">
+                <img class="pc-only lp-support__img" src="../assets/img/inner-branding/support_pc.png" alt="">
+                <img class="sp-only lp-support__img lp-support__img--sp" src="../assets/img/inner-branding/support_sp.png" alt="">
+            </div>
+        </div>
+    </section>
+
+    {% include 'partial/to-contact.njk' %}
+</main>
+
+{% endblock %}

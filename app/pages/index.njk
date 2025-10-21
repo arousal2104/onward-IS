@@ -1,0 +1,258 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set ttl = "" %}
+{% set description = "" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom tags before </body> #}
+{% block customJs %}
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main>
+    <div class="fix-bnr">
+        <em>サービス資料<br class="sp-only">ダウンロード</em>
+        <a href="/service/">お申し込み</a>
+    </div>
+    <div class="fix-bnr--contact sp-only">
+        <em>導入前のご質問・ご相談はお気軽に</em>
+        <a href="/service/">CONTACT</a>
+    </div>
+
+    <section id="hero" class="hero">
+        <div class="hero__side pc-only">SCROLL</div>
+        <div class="hero__in">
+            <h1 class="hero__ttl">アパレル企業の<br class="sp-only">デザイン力・モノづくりの<br class="sp-only">ノウハウを活かして<br class="sp-only">お客様の課題を解決します。</h1>
+        </div>
+        </div>
+    </section>
+
+    <section id="solution" class="solution">
+        <h2 class="ttl-secondary container solution__ttl">
+            <div class="ttl-secondary__in">
+                <em>BUSINESS SOLUTION</em>
+                <span>お客様の抱える様々な課題を解決いたします</span>
+            </div>
+        </h2>
+        <div class="flex">
+            <div class="solution__block solution__block--sales-promotion">
+                <h3 class="ttl-tertiary">セールスプロモーション</h3>
+                <ul class="solution__list">
+                    <li class="solution__item">自社の<span><b>売上・利益向上</b></span>の施策を探している</li>
+                    <li class="solution__item"><span><b>新規顧客開拓</b></span>をしたい</li>
+                    <li class="solution__item">商品・サービスの<span><b>認知度</b></span>を上げたい</li>
+                </ul>
+                <div class="btn btn--small-orange"><a href="">詳しくはこちら</a></div>
+            </div>
+            <div class="solution__block solution__block--corporate-branding">
+                <h3 class="ttl-tertiary">コーポレートブランディング</h3>
+                <ul class="solution__list">
+                    <li class="solution__item">自社の<span><b>企業価値</b></span>を上げたい</li>
+                    <li class="solution__item">顧客からの<span><b>信頼・信用度</b></span>を上げたい</li>
+                    <li class="solution__item">競合との<span><b>差別化</b></span>をしたい</li>
+                </ul>
+                <div class="btn btn--small-orange"><a href="">詳しくはこちら</a></div>
+            </div>
+        </div>
+
+        <div class="flex">
+            <div class="solution__block solution__block--oem-odm">
+                <h3 class="ttl-tertiary">OEM・ODM</h3>
+                <ul class="solution__list">
+                    <li class="solution__item"><span><b>品質・デザイン性</b></span>の高い製品を作りたい</li>
+                    <li class="solution__item"><span><b>企画から製造まで</b></span>一気通貫で任せたい</li>
+                    <li class="solution__item"><span><b>企業価値・商品価値</b></span>が上がる製品を開発したい</li>
+                    <li class="solution__item"><span><b>創造性の高い販売商品</b></span>を作成したい</li>
+                </ul>
+                <div class="btn btn--small-orange"><a href="">詳しくはこちら</a></div>
+            </div>
+            <div class="solution__block solution__block--inner-branding">
+                <h3 class="ttl-tertiary">インナーブランディング</h3>
+                <ul class="solution__list">
+                    <li class="solution__item"><span><b>社員モチベーション</b></span>を向上させたい</li>
+                    <li class="solution__item"><span><b>インナーエンゲージメント</b></span>を向上させたい</li>
+                    <li class="solution__item">企業の<span><b>理念</b><i>や</i><b>カルチャー</b></span>を浸透させたい</li>
+                </ul>
+                <div class="btn btn--small-orange"><a href="">詳しくはこちら</a></div>
+            </div>
+        </div>
+
+        <div class="solution__copy-block pc-only">
+            <div class="solution__copy">お客様の抱える<br>様々な課題を<br>解決いたします</div>
+        </div>
+    </section>
+
+    <section id="our-client" class="our-client">
+        <h2 class="our-client__ttl">メーカー様をはじめ<br class="sp-only">多くの企業様に選ばれています</h2>
+        <ul class="our-client__list">
+            <li class="our-client__item"><img src="./assets/img/top/bnr-sample-logo.png" alt=""></li>
+            <li class="our-client__item"><img src="./assets/img/top/bnr-sample-logo.png" alt=""></li>
+            <li class="our-client__item"><img src="./assets/img/top/bnr-sample-logo.png" alt=""></li>
+            <li class="our-client__item"><img src="./assets/img/top/bnr-sample-logo.png" alt=""></li>
+            <li class="our-client__item"><img src="./assets/img/top/bnr-sample-logo.png" alt=""></li>
+            <li class="our-client__item"><img src="./assets/img/top/bnr-sample-logo.png" alt=""></li>
+        </ul>
+    </section>
+
+    {% include 'partial/document.njk' %}
+
+    <section id="reasons" class="reasons">
+        <h2 class="ttl-secondary container reasons__ttl">
+            <div class="ttl-secondary__in">
+                <em>REASONS</em>
+                <span>選ばれる理由</span>
+            </div>
+        </h2>
+        <div class="reasons__lead">オンワードコーポレートデザインは、<br class="sp-only">高い提案・企画力と、製造まで一貫して<br>社内で行う細やかな体制で<br class="sp-only">多くの企業様に選ばれています。</div>
+
+        <ul class="reasons__list">
+            <li class="reasons__item">
+                <div class="reasons__img"><img src="./assets/img/top/img-reasons01.png" alt=""></div>
+                <p class="reasons__txt">顧客に寄り添った<br>コンサルティング</p>
+            </li>
+            <li class="reasons__item">
+                <div class="reasons__img"><img src="./assets/img/top/img-reasons02.png" alt=""></div>
+                <p class="reasons__txt">オンワードグループならではの<br>デザイン力を生かした商品企画</p>
+            </li>
+            <li class="reasons__item">
+                <div class="reasons__img"><img src="./assets/img/top/img-reasons03.png" alt=""></div>
+                <p class="reasons__txt">企画～製造まで一気通貫で支援</p>
+            </li>
+        </ul>
+
+        <div class="btn btn--more">
+            <a href="">詳しくはこちら</a>
+        </div>
+    </section>
+
+    {% include 'partial/works-cases.njk' %}
+
+    {% include 'partial/company.njk' %}
+
+    {% include 'partial/document.njk' %}
+
+    <section id="column" class="column">
+        <div class="column__in">
+            <h2 class="ttl-secondary ttl-secondary--al column__ttl">
+                <div class="ttl-secondary__in ttl-secondary__in--al">
+                    <em>COLUMN</em>
+                    <span>お役立ちコラム</span>
+                </div>
+            </h2>
+        </div>
+        <div class="column__block flex slick__block">
+            <ul class="column__list" id="js-slick-slide-column">
+                <li class="column__item">
+                    <a href="">
+                        <div class="column__thumb"><img src="https://placehold.jp/576x576.png" alt=""></div>
+                        <span class="column__category">カテゴリ名</span>
+                        <h3 class="column__heading">お知らせタイトルが入ります。</h3>
+                        <span class="column__day">2023.11.23</span>
+                    </a>
+                </li>
+                <li class="column__item">
+                    <a href="">
+                        <div class="column__thumb"><img src="https://placehold.jp/576x576.png" alt=""></div>
+                        <span class="column__category">カテゴリ名</span>
+                        <h3 class="column__heading">お知らせタイトルが入ります。</h3>
+                        <span class="column__day">2023.11.23</span>
+                    </a>
+                </li>
+                <li class="column__item">
+                    <a href="">
+                        <div class="column__thumb"><img src="https://placehold.jp/576x576.png" alt=""></div>
+                        <span class="column__category">カテゴリ名</span>
+                        <h3 class="column__heading">お知らせタイトルが入ります。</h3>
+                        <span class="column__day">2023.11.23</span>
+                    </a>
+                </li>
+                <li class="column__item">
+                    <a href="">
+                        <div class="column__thumb"><img src="https://placehold.jp/576x576.png" alt=""></div>
+                        <span class="column__category">カテゴリ名</span>
+                        <h3 class="column__heading">お知らせタイトルが入ります。</h3>
+                        <span class="column__day">2023.11.23</span>
+                    </a>
+                </li>
+                <li class="column__item">
+                    <a href="">
+                        <div class="column__thumb"><img src="https://placehold.jp/576x576.png" alt=""></div>
+                        <span class="column__category">カテゴリ名</span>
+                        <h3 class="column__heading">お知らせタイトルが入ります。</h3>
+                        <span class="column__day">2023.11.23</span>
+                    </a>
+                </li>
+                <li class="column__item">
+                    <a href="">
+                        <div class="column__thumb"><img src="https://placehold.jp/576x576.png" alt=""></div>
+                        <span class="column__category">カテゴリ名</span>
+                        <h3 class="column__heading">お知らせタイトルが入ります。</h3>
+                        <span class="column__day">2023.11.23</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <div class="btn btn--to-column container"><a href="">お役立ちコラム一覧を見る</a></div>
+    </section>
+
+    <section id="news" class="news">
+        <div class="news__in">
+            <h2 class="ttl-secondary ttl-secondary--al container news__ttl">
+                <div class="ttl-secondary__in ttl-secondary__in--al">
+                    <em>NEWS</em>
+                    <span>お知らせ</span>
+                </div>
+            </h2>
+            <ul class="news__list">
+                <li class="news__item">
+                    <a href="">
+                        <span class="news__day">2023.11.23</span>
+                        <span class="news__category">セールスプロモーション</span>
+                        <h3 class="news__heading">お知らせタイトルが入ります。</h3>
+                    </a>
+                </li>
+                <li class="news__item">
+                    <a href="">
+                        <span class="news__day">2023.11.23</span>
+                        <span class="news__category">コーポレートブランディング</span>
+                        <h3 class="news__heading">お知らせタイトルが入ります。</h3>
+                    </a>
+                </li>
+
+                <li class="news__item">
+                    <a href="">
+                        <span class="news__day">2023.11.23</span>
+                        <span class="news__category">OEM・ODM</span>
+                        <h3 class="news__heading">お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。</h3>
+                    </a>
+                </li>
+                <li class="news__item">
+                    <a href="">
+                        <span class="news__day">2023.11.23</span>
+                        <span class="news__category">インナーブランディング</span>
+                        <h3 class="news__heading">お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。</h3>
+                    </a>
+                </li>
+            </ul>
+            <div class="news__btn">
+                <div class="btn btn--to-news-list">
+                    <a href="">お知らせ一覧を見る</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    {% include 'partial/to-contact.njk' %}
+</main>
+
+{% endblock %}

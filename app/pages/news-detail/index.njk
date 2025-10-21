@@ -1,0 +1,54 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "お知らせタイトルが入ります。" %}
+{% set description = "リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "s" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom relative path #}
+{% set path = "." %}
+
+{# Custom tags before </body> #}
+{% block customJs %}
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main>
+    {% include 'component/fix-bnr.njk' %}
+    {% include 'component/fix-bnr--contact.njk' %}
+
+    <div class="news-article">
+        <div class="news-article__date">2021.3.8</div>
+        <h1 class="news-article__ttl">お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。</h1>
+        <div class="news-article__sns">
+            <div class="news-article__sns-list">
+                <a class="news-article__sns-box" href=""><img src="../assets/img/common/sns-icon01.svg" alt=""></a>
+                <a class="news-article__sns-box" href=""><img src="../assets/img/common/sns-icon02.svg" alt=""></a>
+                <a class="news-article__sns-box" href=""><img src="../assets/img/common/sns-icon03.svg" alt=""></a>
+            </div>
+        </div>
+        <p class="news-article__lead">
+            リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。
+        </p>
+        <div class="news-article__body">
+            <h2>お知らせ見出し１</h2>
+            <img src="../assets/img/column-article/article-img.png" alt="">
+            <h3>お知らせ見出し２</h3>
+            <p>お知らせ本文が入ります。お知らせ本文が入ります。お知らせ本文が入ります。お知らせ本文が入ります。お知らせ本文が入ります。お知らせ本文が入ります。お知らせ本文が入ります。お知らせ本文が入ります。お知らせ本文が入ります。お知らせ本文が入ります。お知らせ本文が入ります。お知らせ本文が入ります。お知らせ本文が入ります。</p>
+            <p>お知らせ本文が入ります。お知らせ本文が入ります。お知らせ本文が入ります。お知らせ本文が入ります。お知らせ本文が入ります。お知らせ本文が入ります。お知らせ本文が入ります。お知らせ本文が入ります。お知らせ本文が入ります。お知らせ本文が入ります。お知らせ本文が入ります。お知らせ本文が入ります。お知らせ本文が入ります。</p>
+        </div>
+    </div>
+
+    {% include 'component/breadcrumbs.njk' %}
+</main>
+
+{% endblock %}

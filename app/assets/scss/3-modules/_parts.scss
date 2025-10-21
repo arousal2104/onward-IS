@@ -1,0 +1,157 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  common-parts
+  ----------------
+*/
+
+// カテゴリ
+.cat {
+  display: inline-block;
+  text-align: center;
+  line-height: 1.4;
+  font-size: 14px;
+  padding: 5px 15px;
+  color: #fff;
+  border: 1px solid #0D5BAB;
+  background: #0D5BAB;
+  @media #{vars.$sp} {
+    font-size: 12px;
+    padding: 3px 10px;
+  }
+}
+
+// 日付
+.time {
+  display: inline-block;
+  font-size: 14px;
+  @media #{vars.$sp} {
+    font-size: 12px;
+  }
+}
+
+// 検索
+.search {
+  max-width: 500px;
+  margin: 0 auto 50px;
+  @media #{vars.$sp} {
+    width: 80%;
+    margin: 0 auto 20px;
+  }
+  &__form {
+    position: relative;
+  }
+  &__input[type=search] {
+    display: block;
+    width: 100%;
+    height: 55px;
+    padding: 5px 10px;
+    font-size: 16px;
+    background: #ccc;
+    border-radius: 27px;
+    &::placeholder {
+      color: #777777;
+      text-align: center;
+      font-weight: 500;
+    }
+    @media #{vars.$sp} {
+      height: 40px;
+    }
+  }
+  &__btn {
+    display: block;
+    width: 55px;
+    height: 55px;
+    padding: 15px;
+    position: absolute;
+    top: 0;
+    right: 5px;
+    z-index: 3;
+    border-radius: 50%;
+    @media #{vars.$sp} {
+      width: 35px;
+      height: 35px;
+      padding: 6px 7px;
+    }
+    img {
+      transition: all .3s;
+    }
+    &:hover {
+      img {
+        transform: scale(1.2);
+      }
+    }
+  }
+}
+
+// 吹き出し（ボタン等）
+.speech {
+  text-align: center;
+  span {
+    display: inline-block;
+    margin-bottom: 10px;
+    line-height: 1.3;
+    font-size: 18px;
+    font-weight: 700;
+    position: relative;
+    @media #{vars.$sp} {
+      font-size: 13px;
+    }
+    &::before {
+      content: "";
+      position: absolute;
+      left: -1.5em;
+      bottom: 10px;
+      display: inline-block;
+      margin-right: 3px;
+      width: 20px;
+      height: 1px;
+      background-color: #333;
+      transform: rotate(60deg);
+      vertical-align: 0.3em;
+      @media #{vars.$sp} {
+        width: 15px;
+      }
+    }
+    &::after {
+      content: "";
+      position: absolute;
+      right: -1.5em;
+      bottom: 10px;
+      display: inline-block;
+      margin-left: 3px;
+      width: 20px;
+      height: 1px;
+      background-color: #333;
+      transform: rotate(-60deg);
+      vertical-align: 0.3em;
+      @media #{vars.$sp} {
+        width: 15px;
+      }
+    }
+    &.cW {
+      color: #fff;
+      &::before {
+        background-color: #fff;
+      }
+      &::after {
+        background-color: #fff;
+      }
+    }
+  }
+}
+
+// マーカーライン
+.marker {
+  background-image: linear-gradient(to bottom, transparent 60%, #FFF826 60%);
+}
+
+// 強調打点
+ruby {
+  rt {
+    font-size: 18px;
+    @media #{vars.$sp} {
+      font-size: 14px;
+    }
+  }
+}

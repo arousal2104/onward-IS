@@ -1,0 +1,35 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "送信完了" %}
+{% set description = "" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom relative path #}
+{% set path = "." %}
+
+{# Custom tags before </body> #}
+{% block customJs %}
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main>
+    <section class="contact-complete">
+        <div class="contact-complete__in">
+            <h1 class="contact-complete__ttl">お問合せ・ご相談<br class="sp-only">ありがとうございます。</h1>
+            <div class="contact-complete__desc">後日、弊社担当より<br class="sp-only">ご連絡させていただきます。</div>
+            <a class="btn btn--back contact-complete__btn" href="">トップページに戻る</a>
+        </div>
+    </section>
+</main>
+
+{% endblock %}

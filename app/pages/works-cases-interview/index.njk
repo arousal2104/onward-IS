@@ -1,0 +1,75 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "上質な世界観を表現する「2023 HAPPY BAG」" %}
+{% set description = "タリーズコーヒー福袋「2023 HAPPY BAG」にて、お客さまロイヤルティ向上に寄与するバッグを製作しました。" %}
+{% set keywords = "" %}
+
+{# Breadcrumb settings, If there is a parent page #}
+{% set parent_title = "WORKS/CASES" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# Custom relative path #}
+{% set path = "." %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom tags before </body> #}
+{% block customJs %}
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main>
+    <div class="two-col">
+        <article class="two-col__main article">
+            <div class="article__category">セールスプロモーション</div>
+            <h1 class="article__ttl">上質な世界観を表現する「2023 HAPPY BAG」</h1>
+            <ul class="slide-items article__img">
+                <li><img src="../assets/img/common/works_detail_01.png" alt=""></li>
+                <li><img src="../assets/img/common/works_detail_01.png" alt=""></li>
+                <li><img src="../assets/img/common/works_detail_01.png" alt=""></li>
+            </ul>
+            <div class="article__info">
+                <p>タリーズコーヒージャパン株式</p>
+                <p>業種：飲食店</p>
+                <p>サービス提供内容：セールスプロモーション</p>
+            </div>
+
+            <div class="article__body">
+
+                <h1 style="text-align: center;">2023 HAPPY BAG</h1>
+                <p>タリーズコーヒー福袋「2023 HAPPY BAG」にて、お客さまロイヤルティ向上に寄与するバッグを製作しました。アクセントカラーを用いたシンプルなデザインに仕上げることで、タリーズコーヒーの上質な世界観を表現。バッグ内側にはタンブラーが収納できる工夫を施すなど細部までデザインと機能性にこだわりました。</p>
+
+                <div class="article-toc">
+                    <h2>目次</h2>
+                    <ul>
+                        <li>目次が入ります。目次が入ります。目次が入ります。目次が入ります。</li>
+                        <li>目次が入ります。目次が入ります。目次が入ります。目次が入ります。</li>
+                        <li>目次が入ります。目次が入ります。目次が入ります。目次が入ります。</li>
+                        <li>目次が入ります。目次が入ります。目次が入ります。目次が入ります。</li>
+                        <li>目次が入ります。目次が入ります。目次が入ります。目次が入ります。</li>
+                    </ul>
+                </div>
+
+                <h2>導入前の課題について</h2>
+                <h3>導入前の課題について教えてください。</h3>
+                <p>テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。す。テキストが入ります。</p>
+                <img src="../assets/img/common/works_detail_02.png" alt="">
+            </div>
+        </article>
+
+        {% include 'partial/article-sidebar.njk' %}
+    </div>
+
+    {% include 'component/breadcrumbs.njk' %}
+
+    {% include 'partial/to-contact.njk' %}
+</main>
+
+{% endblock %}

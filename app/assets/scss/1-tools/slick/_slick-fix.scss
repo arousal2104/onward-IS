@@ -1,0 +1,44 @@
+@use "sass:meta";
+/* Slider */
+.slick__block {
+    overflow: visible;
+    width: 88%;
+    margin: 0 0 0 auto;
+    position: relative;
+}
+
+#js-slick-slide-column,
+#js-slick-slide-works {
+
+    .slick-list {
+        width: 100%;
+        overflow: hidden;
+        // padding: 0 (128/ 1440)*100vw 0 0;
+
+        // &.item-over {
+        //     padding: 0 (128/ 1440)*100vw;
+        // }
+    }
+
+    .slick-slide {
+        height: auto!important;
+        -webkit-backface-visibility: hidden;
+        -webkit-transform-style: preserve-3d;
+    }
+
+    .slick-prev.slick-arrow {
+        display: none !important;
+    }
+
+    .slick-arrow {
+        position: absolute;
+        width: calc(76 / 1440 * 100vw);
+        left: calc(-112 / 1440 * 100vw);
+        cursor: pointer;
+    }
+    .slick-track {
+        display: flex;
+        flex-flow: row nowrap;
+        margin: 0 !important;
+    }
+}

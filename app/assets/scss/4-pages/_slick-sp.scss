@@ -1,0 +1,60 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  slick スマホ設定
+
+  slickの元cssは、/1-tools/slick/_slick.scssを参照
+  ----------------
+*/
+
+/* Arrows */
+
+.slick-prev,
+.slick-next {
+  @media #{vars.$sp} {
+    height: 50px;
+    width: 20px;
+  }
+}
+
+.slick-prev {
+  &:before {
+    @media #{vars.$sp} {
+      border-top: 25px solid transparent;
+      border-bottom: 25px solid transparent;
+      border-left: 0;
+      border-right: 20px solid rgba(14, 28, 56, .6);
+    }
+
+    [dir="rtl"] & {
+      @media #{vars.$sp} {
+        border-top: 25px solid transparent;
+        border-bottom: 25px solid transparent;
+        border-left: 20px solid rgba(14, 28, 56, .6);
+        border-right: 0;
+      }
+    }
+  }
+}
+
+.slick-next {
+
+  &:before {
+    @media #{vars.$sp} {
+      border-top: 25px solid transparent;
+      border-bottom: 25px solid transparent;
+      border-left: 20px solid rgba(14, 28, 56, .6);
+      border-right: 0;
+    }
+
+    [dir="rtl"] & {
+
+      @media #{vars.$sp} {
+        border-top: 25px solid transparent;
+        border-bottom: 25px solid transparent;
+        border-left: 0;
+        border-right: 20px solid rgba(14, 28, 56, .6);
+      }
+    }
+  }
+}

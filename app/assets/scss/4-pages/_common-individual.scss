@@ -1,0 +1,97 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  TOP
+  ----------------
+*/
+
+.in-hero {
+  position: relative;
+  display: block;
+  background: vars.$primary-color;
+  padding-bottom: 72px;
+  margin-bottom: 80px;
+
+  @media #{vars.$sp} {
+    padding-bottom: 32px;
+  }
+
+  &__in {
+    margin: auto;
+    width: 100%;
+    max-width: 1300px;
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    padding: 144px 0;
+    color: #fff;
+    position: relative;
+    align-items: center;
+    text-align: center;
+
+    &--reason {
+      background: url("../img/reason/hero.png") no-repeat center / cover;
+    }
+
+    &--works-cases {
+      background: url("../img/works-cases/hero.png") no-repeat center / cover;
+    }
+
+    &--column {
+      background: url("../img/column/hero.png") no-repeat center / cover;
+    }
+
+    &--document {
+      background: url("../img/document/hero.png") no-repeat center / cover;
+    }
+
+    &--document-service {
+      background: url("../img/document-service/hero.png") no-repeat center / cover;
+    }
+
+    &--company {
+      background: url("../img/company/hero.jpg") no-repeat center / cover;
+    }
+
+    @media #{vars.$sp} {
+      padding: 80px 24px;
+    }
+  }
+
+  &__ttl {
+    position: relative;
+    z-index: 1;
+    font-size: 50px;
+    // @include roboto-bold;
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    line-height: 1;
+
+    @media #{vars.$sp} {
+      font-size: calc(90 / 780 * 100vw);
+    }
+  }
+
+  &__ruby {
+    margin-bottom: 40px;
+    position: relative;
+    z-index: 1;
+    font-size: 20px;
+    font-weight: bold;
+
+    @media #{vars.$sp} {
+      font-size: calc(30 / 780 * 100vw);
+    }
+  }
+
+  &__desc {
+    position: relative;
+    z-index: 1;
+    font-size: 20px;
+
+    @media #{vars.$sp} {
+      font-size: calc(30 / 780 * 100vw);
+    }
+  }
+}

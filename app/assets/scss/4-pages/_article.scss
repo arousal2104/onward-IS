@@ -1,0 +1,172 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  TOP
+  ----------------
+*/
+
+.two-col {
+  padding: 80px 0;
+  display: flex;
+  max-width: 1120px;
+  margin: auto;
+  justify-content: space-between;
+
+  @media #{vars.$sp} {
+    flex-flow: column;
+  }
+
+  &__main {
+    margin-bottom: 80px;
+    // padding-right: 88px;
+    padding-right: 40px;
+    width: 100%;
+
+    @media #{vars.$sp} {
+      padding-right: 0;
+    }
+  }
+
+  &__sidebar {
+    min-width: 340px;
+    width: 340px;
+    @media #{vars.$sp} {
+      min-width: auto;
+      width: 100%;
+    }
+  }
+}
+
+.article {
+  @media #{vars.$sp} {
+    padding: 0 24px;
+  }
+
+  &__category {
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    font-size: 13px;
+    color: #A5A5A5;
+
+    &::before {
+      content: '';
+      display: block;
+      height: 2px;
+      width: 8px;
+      background-color: #F8BE02;
+      margin-right: 8px;
+    }
+  }
+
+  &__ttl {
+    margin-bottom: 32px;
+    font-size: 32px;
+    font-weight: bold;
+  }
+
+  &__img {
+    width: 100%;
+    max-width: 692px;
+    margin: 0 auto;
+    .slick-slide img {
+      max-height: 460px;
+      object-fit: contain;
+      margin-bottom: 50px;
+      @media #{vars.$sp} {
+        max-height: 260px;
+        margin-bottom: 20px;
+      }
+    }
+  }
+
+  &__info {
+    margin-bottom: 32px;
+    padding: 32px 56px;
+    background-color: #0E1C38;
+    color: #fff;
+
+    p {
+      font-size: 20px;
+      font-weight: bold;
+      line-height: 1.4;
+    }
+
+    p + p {
+      margin-top: 8px;
+    }
+
+    @media #{vars.$sp} {
+      padding: 24px;
+
+      p {
+        font-size: 16px;
+      }
+    }
+  }
+
+  &__body {
+    * {
+      margin-bottom: 32px;
+    }
+
+    h1 {
+      font-size: 32px;
+      font-weight: bold;
+    }
+
+    h2 {
+      font-size: 28px;
+      font-weight: bold;
+      border-bottom: 1px solid #AAAAAA;
+    }
+
+    h3 {
+      font-size: 20px;
+      font-weight: bold;
+
+    }
+  }
+
+  .btn--more {
+    text-align: center;
+    margin-top: 100px;
+    @media #{vars.$sp} {
+      margin-top: 40px;
+    }
+  }
+}
+
+.article-toc {
+  padding: 32px;
+
+  h2 {
+    font-size: 20px;
+    border-bottom: 0;
+  }
+
+  ul {
+    margin-bottom: 0;
+    padding-left: 24px;
+  }
+
+  li {
+    margin-bottom: 0;
+    position: relative;
+
+      &::before {
+        content: "";
+        position: absolute;
+        top: 12px;
+        left: -24px;
+        width: 6px;
+        height: 6px;
+        background-color: #000;
+        border-radius: 50%;
+      }
+  }
+
+  li + li {
+    margin-top: 8px;
+  }
+}

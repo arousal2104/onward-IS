@@ -1,0 +1,48 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "上質な世界観を表現する「2023 HAPPY BAG」" %}
+{% set description = "タリーズコーヒー福袋「2023 HAPPY BAG」にて、お客さまロイヤルティ向上に寄与するバッグを製作しました。" %}
+{% set keywords = "" %}
+
+{# Breadcrumb settings, If there is a parent page #}
+{% set parent_title = "WORKS/CASES" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# Custom relative path #}
+{% set path = "." %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom tags before </body> #}
+{% block customJs %}
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main>
+    <div class="two-col">
+        <article class="two-col__main article">
+            <div class="article__category">セールスプロモーション</div>
+            <div class="article__body">
+                <h1>上質な世界観を表現する「2023 HAPPY BAG」</h1>
+                <img src="../assets/img/common/works_detail_01.png" alt="">
+                <h1 style="text-align: center;">2023 HAPPY BAG</h1>
+                <p>タリーズコーヒー福袋「2023 HAPPY BAG」にて、お客さまロイヤルティ向上に寄与するバッグを製作しました。アクセントカラーを用いたシンプルなデザインに仕上げることで、タリーズコーヒーの上質な世界観を表現。バッグ内側にはタンブラーが収納できる工夫を施すなど細部までデザインと機能性にこだわりました。</p>
+            </div>
+        </article>
+
+        {% include 'partial/article-sidebar.njk' %}
+    </div>
+
+    {% include 'component/breadcrumbs.njk' %}
+
+    {% include 'partial/to-contact.njk' %}
+</main>
+
+{% endblock %}

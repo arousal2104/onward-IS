@@ -1,0 +1,18 @@
+<div class="breadcrumbs">
+    <ul class="breadcrumbs__list">
+        <li class="breadcrumbs__item">
+            <span>トップ</span>
+        </li>
+
+        {% if parent_title %}
+            <li class="breadcrumbs__item">
+                <a href="">{{ parent_title }}</a>
+            </li>
+        {% endif %}
+
+
+        <li class="breadcrumbs__item">
+            <a href=""> {% if title %}{{ title }}{% endif %}</a>
+        </li>
+    </ul>
+</div>

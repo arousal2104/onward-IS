@@ -1,0 +1,82 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  common
+  ----------------
+*/
+
+.contact-complete {
+  padding: 80px 0;
+
+  &__in {
+    max-width: 1120px;
+    margin: auto;
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    text-align: center;
+
+    @media #{vars.$sp} {
+      padding: 0 24px;
+    }
+  }
+
+  &__ttl {
+    margin-bottom: 32px;
+    font-size: 35px;
+    font-weight: bold;
+    line-height: 1;
+
+    @media #{vars.$sp} {
+      margin-bottom: 16px;
+      font-size: 22px;
+      line-height: 1.6;
+    }
+  }
+
+  &__desc {
+    margin-bottom: 64px;
+    font-size: 20px;
+
+    @media #{vars.$sp} {
+      font-size: 16px;
+    }
+  }
+
+  &__line {
+    display: flex;
+    justify-content: space-between;
+
+    &--reverse {
+      flex-flow: row-reverse;
+    }
+  }
+
+  &__line + &__line {
+    margin-top: 80px;
+  }
+
+  &__cont {
+    width: calc(50% - 40px);
+  }
+
+  &__num {
+    // @include roboto-bold;
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 76px;
+    color: #5D72AA;
+    line-height: 1.6;
+  }
+
+
+  &__img-wrap {
+    width: calc(50% - 40px);
+    height: 100%;
+  }
+
+  &__img {
+    height: 100%;
+  }
+}

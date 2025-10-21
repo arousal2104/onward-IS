@@ -1,0 +1,83 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "" %}
+{% set description = "" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "s" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom relative path #}
+{% set path = "." %}
+
+{# Custom tags before </body> #}
+{% block customJs %}  
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+
+<main class="magazine measure">
+		  
+  <section class="">
+    <div class="containers narrow flex aiC jcA gap60">
+
+      <!-- <article class="sub-conts half article">
+
+        <div class="wp-slick">
+          <figure><img src="https://solution.onward-cd.co.jp/wp-content/uploads/2024/06/service1.png" alt="インサイトセールス事業 サービス案内"></figure>
+        </div>
+
+      </article> -->
+
+      <aside class="side-form">
+
+        <h1 class="article__ttl">インサイトセールス事業<br>サービス案内</h1>
+        <div class="article__sub"><span>フォーム入力不要！<br class="sp-only">クリックでPDFが開きます</span></div>
+        <div class="btn btn--document"><a href="https://solution.onward-cd.co.jp/wp-content/uploads/2024/11/onwardcorporatedesign_service_20241108.pdf" download="インサイトセールス事業 サービス案内">資料を見る</a></div>
+
+      </aside>
+      
+    </div>
+  </section>
+
+</main>
+
+<main class="catalogDetail">
+<section class="catalogDetail">
+    <div class="containers narrow flex aiC jcC">
+
+      <article class="sub-conts half article">
+
+        <div class="wp-slick">
+          <figure><img src="{{ path }}assets/img/common/img-raffiria_catalog.jpg" alt="「ラフィーリア」商品カタログ（24P）"></figure>
+        </div>
+
+      </article>
+
+      <aside class="side-form half">
+
+        <h1 class="article__ttl">「ラフィーリア」<br>商品カタログ（24P）</h1>
+
+        <a href="{{ path }}assets/img/common/raffiria_catalog.pdf" class="more mt40" download="「ラフィーリア」商品カタログ（24P）">ダウンロード</a>
+
+      </aside>
+      
+    </div>
+</section>
+
+<section class="breadcrumb">
+        <a href="../">トップ</a>
+        <span>&gt;</span>
+        <span>「ラフィーリア」商品カタログ（24P）</span>
+</section>
+</main>
+
+
+{% endblock %}

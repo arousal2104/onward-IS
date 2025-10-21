@@ -1,0 +1,137 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "記事タイトルが入ります。記事タイトルが入ります。記事タイトルが入" %}
+{% set description = "記事説明文が入ります。記事説明文が入ります。記事説明文が入ります。記事説明文が入ります。" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "s" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom relative path #}
+{% set path = "." %}
+
+{# Custom tags before </body> #}
+{% block customJs %}
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main>
+    {% include 'component/fix-bnr.njk' %}
+    {% include 'component/fix-bnr--contact.njk' %}
+
+    <div class="two-col">
+        <article class="two-col__main column-article">
+            <div class="column-article__category">セールスプロモーション</div>
+            <h1 class="column-article__ttl">上質な世界観を表現する「2023 HAPPY BAG」</h1>
+            <div class="column-article__sns">
+                <div class="column-article__sns-list">
+                    <a class="column-article__sns-box" href=""><img src="../assets/img/common/sns-icon01.svg" alt=""></a>
+                    <a class="column-article__sns-box" href=""><img src="../assets/img/common/sns-icon02.svg" alt=""></a>
+                    <a class="column-article__sns-box" href=""><img src="../assets/img/common/sns-icon03.svg" alt=""></a>
+                </div>
+            </div>
+            <p class="column-article__lead">
+                記事説明文が入ります。記事説明文が入ります。記事説明文が入ります。記事説明文が入ります。記事説明文が入ります。記事説明文が入ります。記事説明文が入ります。記事説明文が入ります。記事説明文が入ります。
+                記事説明文が入ります。記事説明文が入ります。記事説明文が入ります。記事説明文が入ります。記事説明文が入ります。
+            </p>
+            <div class="column-article__body">
+                <div class="column-article-toc">
+                    <h2>目次</h2>
+                    <ul>
+                        <li>
+                            <a>段落（タイトル）が入ります。段落（タイトル）が入ります。</a>
+                            <ul>
+                                <li><a>小見出し（タイトル）が入ります。</a></li>
+                                <li><a>小見出し（タイトル）が入ります。</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a>段落（タイトル）が入ります。段落（タイトル）が入ります。</a>
+                            <ul>
+                                <li><a>小見出し（タイトル）が入ります。</a></li>
+                                <li><a>小見出し（タイトル）が入ります。</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <h2>導入前の課題について</h2>
+                <img src="../assets/img/column-article/article-img.png" alt="">
+                <h3>導入前の課題について教えてください。</h3>
+                <a class="column-article-card">
+                    <div class="column-article-card__img">
+                        <img src="../assets/img/column-article/article-img.png" alt="">
+                    </div>
+                    <div class="column-article-card__text">
+                        <h4 class="column-article-card__ttl">コラムタイトルが入ります。コラムタイトルが入ります。コラムタイトルが入ります。コラムタイトルが入り</h4>
+                        <p class="column-article-card__lead">リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が ...</p>
+                    </div>
+                </a>
+                <p>テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。す。テキストが入ります。</p>
+                <p>テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。す。テキストが入ります。</p>
+                <img src="../assets/img/column-article/article-img.png" alt="">
+
+                <div class="column-article-board">
+                    <h4 class="column-article-board__ttl">お役立ち資料</h4>
+                    <div class="column-article-board__body">
+                        <div class="column-article-board__document">
+                            <div class="column-article-board__document-img">
+                                <img src="../assets/img/column-article/document.png" alt="">
+                            </div>
+                            <div class="column-article-board__document-text">
+                                <h5 class="column-article-board__document-ttl">資料タイトルが入ります。資料タイトルが入ります。資料タイトルが入ります。</h5>
+                                <p class="column-article-board__document-lead">資料キャッチコピーが入ります。資料キャッチコピーが入ります。資料キャッチコピーが入ります。</p>
+                            </div>
+                        </div>
+                        <a class="column-article-board__document-btn btn01">資料をダウンロード</a>
+                    </div>
+                </div>
+
+                <div class="column-article-board">
+                    <h4 class="column-article-board__ttl">関連コラム</h4>
+                    <div class="column-article-board__body">
+                        <a class="column-article-board__column">
+                            <div class="column-article-board__column-img">
+                                <img src="../assets/img/column-article/article-img.png" alt="">
+                            </div>
+                            <div class="column-article-board__column-text">
+                                <h5 class="column-article-board__column-ttl">コラムタイトルが入ります。コラムタイトルが入ります。コラムタイトルが入ります。コラムタイトルが入り</h5>
+                            </div>
+                        </a>
+
+                        <a class="column-article-board__column">
+                            <div class="column-article-board__column-img">
+                                <img src="../assets/img/column-article/article-img.png" alt="">
+                            </div>
+                            <div class="column-article-board__column-text">
+                                <h5 class="column-article-board__column-ttl">コラムタイトルが入ります。コラムタイトルが入ります。コラムタイトルが入ります。コラムタイトルが入り</h5>
+                            </div>
+                        </a>
+
+                        <a class="column-article-board__column">
+                            <div class="column-article-board__column-img">
+                                <img src="../assets/img/column-article/article-img.png" alt="">
+                            </div>
+                            <div class="column-article-board__column-text">
+                                <h5 class="column-article-board__column-ttl">コラムタイトルが入ります。コラムタイトルが入ります。コラムタイトルが入ります。コラムタイトルが入り</h5>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        {% include 'partial/column-sidebar.njk' %}
+    </div>
+
+    {% include 'component/breadcrumbs.njk' %}
+</main>
+
+{% endblock %}

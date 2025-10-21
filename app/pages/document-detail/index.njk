@@ -1,0 +1,67 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "記事タイトルが入ります。記事タイトルが入ります。記事タイトルが入" %}
+{% set description = "記事説明文が入ります。記事説明文が入ります。記事説明文が入ります。記事説明文が入ります。" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "s" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom relative path #}
+{% set path = "." %}
+
+{# Custom tags before </body> #}
+{% block customJs %}
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main>
+    {% include 'component/fix-bnr.njk' %}
+    {% include 'component/fix-bnr--contact.njk' %}
+
+    <div class="two-col">
+        <article class="two-col__main document-article">
+            <h1 class="document-article__ttl">資料タイトルが入ります。資料タイトルが入ります。資料タイトルが入(32文字程度)</h1>
+            <div class="document-article__body">
+                <div class="document-article__slider">
+                    <img src="../assets/img/column-article/article-img.png" alt="">
+                </div>
+
+                <p>資料説明文が入ります。資料説明文が入ります。資料説明文が入ります。資料説明文が入ります。資料説明文が入ります。資料説明文が入ります。資料説明文が入ります。資料説明文が入ります。資料説明文が入ります。資料説明文が入ります。</p>
+                <p>資料説明文が入ります。資料説明文が入ります。資料説明文が入ります。資料説明文が入ります。資料説明文が入ります。資料説明文が入ります。資料説明文が入ります。資料説明文が入ります。資料説明文が入ります。資料説明文が入ります。</p>
+                <div class="document-article-toc">
+                    <h2>本資料の目次</h2>
+                    <ul>
+                        <li>
+                            <p>章タイトルが入ります。章タイトルが入ります。</p>
+                            <ul>
+                                <li><p>見出しが入ります。見出しが入ります。</p></li>
+                                <li><p>見出しが入ります。見出しが入ります。</p></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <p>章タイトルが入ります。章タイトルが入ります。</p>
+                            <ul>
+                                <li><p>見出しが入ります。見出しが入ります。</p></li>
+                                <li><p>見出しが入ります。見出しが入ります。</p></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </article>
+
+        {% include 'partial/document-sidebar.njk' %}
+    </div>
+
+    {% include 'component/breadcrumbs.njk' %}
+</main>
+
+{% endblock %}
